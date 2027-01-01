@@ -1,0 +1,105 @@
+YTDForge Desktop 1.1.0
+================================
+
+Same core as Web 1.0.14, with a self-contained portable desktop folder.
+This is the source-based desktop release candidate, not an already
+compiled installer. You can run it on a Windows or Linux development
+computer with Internet access, Node.js 22+ and npm installed.
+
+FIRST RUN
+Windows: double-click start.bat.
+Linux: chmod +x start.sh && ./start.sh
+The first launch downloads Electron and its build tooling through npm,
+then runs the app. Electron bundles its own Chromium and Node runtime.
+The startup screen remains visible while the managed yt-dlp, compatible JavaScript runtime, FFmpeg and FFprobe tools
+are installed or checked automatically.
+A local loopback backend is automatically selected on a free port; an
+external browser is not needed. Folder picker and Open folder are native
+desktop operations. Closing the application is blocked while downloads
+or tool updates are running; stop the active jobs, then close.
+
+BUILD A DISTRIBUTABLE ON EACH OPERATING SYSTEM
+After first launch (or npm install):
+Windows: npm run build:win
+Linux:   npm run build:linux
+The build configuration requests Windows NSIS + portable .exe and Linux
+AppImage x64 artifacts in dist/. Built artifacts bundle Electron; they
+still install/update managed downloader tools on first startup and use
+FFmpeg if present. No external Node/npm is needed for compiled builds.
+Do not distribute or call these release-ready until tested. Unsigned
+Windows executables may trigger SmartScreen; do not bypass warnings from
+unknown packages. Publish verified hashes and sign releases where feasible.
+Electron/npm dependency installation and packaging could not be executed
+in this restricted workspace. The package does not contain node_modules
+or a generated lockfile; record the resolved npm lockfile on first
+successful target-system build for reproducibility.
+
+DATA AND PORTABLE STORAGE
+The source ZIP launched with start.bat or start.sh is portable. Extract it
+into a writable directory. Its application root contains all persistent
+YTDForge storage:
+  downloads/       downloaded videos, including explicitly merged downloads
+  media-output/    completed manual FFmpeg Media Tools results
+  data/            queue and desktop-preferences.json (theme, settings, drafts)
+  jobs/            download job history/logs
+  media-data/      Media Tools history/logs
+  logs/            desktop/application/launcher logs
+  tools/           managed downloader and JavaScript runtime
+  electron-profile/ Electron profile, session/cache and crash data
+  cache/           managed runtime and first-launch dependency caches
+
+The Windows portable EXE and Linux AppImage use the folder containing the
+outer executable, not a temporary extraction directory or an AppImage
+mount. Put each in its own writable YTDForge folder. The optional NSIS
+installed edition still uses a writable per-user data root. It is not
+necessary to use that installer to run the portable edition.
+
+Diagnostics reports the active storage root. Browse still allows an
+absolute custom output folder, including another drive. Folders selected
+inside the root are saved as relative paths. If the portable folder cannot
+be written, startup stops with an explanation instead of using AppData.
+Operating system temporary files and externally installed dependencies
+such as FFmpeg may still exist outside the application folder.
+
+UPGRADE FROM OLDER PREVIEWS
+Close the previous app, extract Desktop 1.1.0 to a new folder, and start it
+with start.bat or start.sh. Previous downloads and histories in
+%APPDATA%/YTDForge Desktop (Windows) or ~/.config/YTDForge Desktop (Linux)
+are not moved, deleted or automatically imported. To reuse old media,
+copy downloads/ and media-output/ contents into the corresponding new
+folders, keeping originals and not overwriting existing files. Use the old
+release if you need its original activity history. A newly created
+portable root starts with a fresh queue/settings; custom absolute paths
+and older Media Tools output history are not automatically rebased when
+a folder is relocated.
+
+Keep Web 1.0.14 separate. The desktop app cannot enable network mode.
+Use Web for LAN/VPN network delivery.
+
+TEST STATUS
+Core offline tests, JavaScript syntax and package configuration validated.
+Electron runtime, native dialogs, build commands and actual media
+downloads must still be tested on Windows and Linux.
+
+Media Tools now includes native multi-file selection and uses the same
+FFmpeg processing core as Web 1.0.14. See MEDIA_TOOLS.txt.
+
+MERGE FOLDER AFTER AN UPGRADE
+Close both versions first. If you want the previous download order in
+Preview 6, copy downloads/, data/ and jobs/ from the previous portable
+folder into the new one (keep backups and do not replace new activity).
+Exact relative output paths from older logs can be matched in the new
+root. Files lacking a corresponding queue/log entry must be selected
+manually; the original queue order cannot be recovered from files alone.
+
+Activity: Clear finished hides completed, failed, cancelled and interrupted jobs
+without deleting files or logs. Choose Show > Cleared history and Restore
+cleared to bring them back. Waiting and running jobs remain visible. Folder
+merging continues to use the stored download order. Network activity clearing
+is private to the current browser.
+
+Media Tools: click Use result as input on a completed operation to validate
+its file and start a new single-file video or audio workflow with a fresh
+output name. You can then choose trim, normalize, convert, or other operations.
+No processing starts without your explicit Run click. For sequential merging,
+add at least two videos and choose Merge video files.

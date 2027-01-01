@@ -1,0 +1,1042 @@
+{
+  "title": "YTDForge User Manual",
+  "versions": "Desktop 1.1.0 · Web 1.0.14",
+  "pages": [
+    {
+      "page": 1,
+      "title": "User manual",
+      "image": "/manual/page-01.png",
+      "links": [
+        {
+          "page": 3,
+          "rect": [
+            6.8627,
+            79.9242,
+            31.0458,
+            5.303
+          ],
+          "label": "Go to Quick start: download"
+        },
+        {
+          "page": 2,
+          "rect": [
+            39.8693,
+            79.9242,
+            27.1242,
+            5.303
+          ],
+          "label": "Go to Contents"
+        }
+      ],
+      "text": "YTDForge\nA FORGEAF PRODUCT\nVideo download &\nmedia processing\nstudio.\nVisual quick start for everyday tasks, followed by a complete field-by-field\ntechnical reference for both Desktop and Web editions.\nACQUIRE\nQueue and formats\nPROCESS\nFFmpeg Media Tools\nDELIVER\nLocal or remote\nDesktop 1.1.0\nWeb 1.0.14\nWindows and Linux\nStandalone and authenticated network\nStart here: quick guide\nFull contents\nBuild because we love it. Share because it’s useful.\nFORGEAF  /  RELEASE MANUAL\n"
+    },
+    {
+      "page": 2,
+      "title": "Contents",
+      "image": "/manual/page-02.png",
+      "links": [
+        {
+          "page": 3,
+          "rect": [
+            6.8627,
+            21.9697,
+            42.1569,
+            4.2929
+          ],
+          "label": "Go to Quick start: download"
+        },
+        {
+          "page": 4,
+          "rect": [
+            50.9804,
+            21.9697,
+            42.1569,
+            4.2929
+          ],
+          "label": "Go to Quick start: merge videos"
+        },
+        {
+          "page": 5,
+          "rect": [
+            6.8627,
+            26.8939,
+            42.1569,
+            4.2929
+          ],
+          "label": "Go to Quick start: media tools"
+        },
+        {
+          "page": 6,
+          "rect": [
+            50.9804,
+            26.8939,
+            42.1569,
+            4.2929
+          ],
+          "label": "Go to Quick start: supported sites"
+        },
+        {
+          "page": 7,
+          "rect": [
+            6.8627,
+            35.9848,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Get started"
+        },
+        {
+          "page": 8,
+          "rect": [
+            6.8627,
+            40.404,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Download media"
+        },
+        {
+          "page": 9,
+          "rect": [
+            6.8627,
+            44.8232,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Choose formats & profiles"
+        },
+        {
+          "page": 10,
+          "rect": [
+            6.8627,
+            49.2424,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Inspect sites & formats"
+        },
+        {
+          "page": 11,
+          "rect": [
+            6.8627,
+            53.6616,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Media Tools"
+        },
+        {
+          "page": 12,
+          "rect": [
+            6.8627,
+            58.0808,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Join clips or combine tracks"
+        },
+        {
+          "page": 13,
+          "rect": [
+            6.8627,
+            62.5,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Trim, convert & batch"
+        },
+        {
+          "page": 14,
+          "rect": [
+            6.8627,
+            66.9192,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Use the Web edition remotely"
+        },
+        {
+          "page": 15,
+          "rect": [
+            6.8627,
+            71.3384,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Storage & activity"
+        },
+        {
+          "page": 16,
+          "rect": [
+            6.8627,
+            75.7576,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Diagnostics & troubleshooting"
+        },
+        {
+          "page": 17,
+          "rect": [
+            6.8627,
+            80.1768,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Release & support"
+        },
+        {
+          "page": 18,
+          "rect": [
+            50.9804,
+            35.9848,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Download input fields"
+        },
+        {
+          "page": 19,
+          "rect": [
+            50.9804,
+            40.404,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Filename templates & profiles"
+        },
+        {
+          "page": 20,
+          "rect": [
+            50.9804,
+            44.8232,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Cookies & extra options"
+        },
+        {
+          "page": 21,
+          "rect": [
+            50.9804,
+            49.2424,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Advanced option values"
+        },
+        {
+          "page": 22,
+          "rect": [
+            50.9804,
+            53.6616,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Advanced option switches"
+        },
+        {
+          "page": 23,
+          "rect": [
+            50.9804,
+            58.0808,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Media Tools input paths"
+        },
+        {
+          "page": 24,
+          "rect": [
+            50.9804,
+            62.5,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Processing settings"
+        },
+        {
+          "page": 25,
+          "rect": [
+            50.9804,
+            66.9192,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Time inputs & trimming"
+        },
+        {
+          "page": 26,
+          "rect": [
+            50.9804,
+            71.3384,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Processing recipes"
+        },
+        {
+          "page": 27,
+          "rect": [
+            50.9804,
+            75.7576,
+            42.1569,
+            4.0404
+          ],
+          "label": "Go to Network & reusable settings"
+        },
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 3,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Quick start: download"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nContents\nChoose the visual quick start or jump to the technical reference.\nQUICK START  /  REAL SCREENSHOTS\nQuick start: download\n03\nQuick start: merge videos\n04\nQuick start: media tools\n05\nQuick start: supported sites\n06\nWORKFLOW GUIDE\nGet started\n07\nDownload media\n08\nChoose formats & profiles\n09\nInspect sites & formats\n10\nMedia Tools\n11\nJoin clips or combine tracks\n12\nTrim, convert & batch\n13\nUse the Web edition remotely\n14\nStorage & activity\n15\nDiagnostics & troubleshooting\n16\nRelease & support\n17\nINPUT REFERENCE & EXAMPLES\nDownload input fields\n18\nFilename templates & profiles\n19\nCookies & extra options\n20\nAdvanced option values\n21\nAdvanced option switches\n22\nMedia Tools input paths\n23\nProcessing settings\n24\nTime inputs & trimming\n25\nProcessing recipes\n26\nNetwork & reusable settings\n27\nSelect any entry or page number. Contents and Next section in every footer, PDF bookmarks, and\nin-app search make the longer reference easy to navigate.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n02  /  27\n"
+    },
+    {
+      "page": 3,
+      "title": "Quick start: download",
+      "image": "/manual/page-03.png",
+      "links": [
+        {
+          "page": 8,
+          "rect": [
+            6.8627,
+            87.9197,
+            42.7563,
+            2.1465
+          ],
+          "label": "Go to Download media"
+        },
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 4,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Quick start: merge videos"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nQuick start: download\nPaste links, leave the defaults, and start the download.\n1\n2\n3\n4\nActual Desktop 1.1.0 with three links staged. The same main workflow is available in Web.\n1\nPaste the links\nPaste one authorized media URL per line. For a batch, click Add to queue; the links appear\nunder Ready to submit.\n2\nLeave the defaults\nBest quality, three simultaneous downloads, the downloads folder and automatic filenames suit\nmost users.\n3\nStart the download\nClick Start queue for staged links, or Download URL now to submit directly.\nJUST STARTED\nAS FILES FINISH\n4\nWait for Completed\nActivity updates automatically. If waiting jobs are paused, click Resume. When finished, click\nOpen folder to find your files.\nMore detail: download workflow and options\nFORGEAF  /  YTDFORGE\nContents\nNext section\n03  /  27\n"
+    },
+    {
+      "page": 4,
+      "title": "Quick start: merge videos",
+      "image": "/manual/page-04.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 5,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Quick start: media tools"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nQuick start: merge videos\nJoin completed downloads in the desired order. No manual FFmpeg setup.\n1\n1. Wait for the desired downloads to finish. Click Merge download folder... on the dashboard.\nCompleted videos load in submission order.\n2\n3\n4\nActual 1.1.0 after clicking the shortcut: three videos loaded, ready to merge. Personal path obscured.\n2\nCheck the list (optional reorder)\nClips play top to bottom. Use the up/down arrows only if you want to change that order.\n3\nKeep the defaults\nMP4, Balanced, Keep original and Automatic suit most joins. Keep the generated name and\nfolder unless you need to change them.\n4\nClick Merge video files\nWait for Completed, then click Open output folder (or Save remotely). Original clips stay\nunchanged.\nActual merge in progress. Compatibility re-encoding takes longer than lossless concat.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n04  /  27\n"
+    },
+    {
+      "page": 5,
+      "title": "Quick start: media tools",
+      "image": "/manual/page-05.png",
+      "links": [
+        {
+          "page": 26,
+          "rect": [
+            6.8627,
+            87.7594,
+            40.5436,
+            2.1465
+          ],
+          "label": "Go to Processing recipes"
+        },
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 6,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Quick start: supported sites"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nQuick start: media tools\nUse an existing file, choose the operation, then click its orange action button.\n1\n2\n3\n4\nActual 1.1.0 Media Tools before a file or operation is selected. Personal folder path hidden.\n1\nChoose your existing video or audio\nClick Choose files... on Desktop, or browse a folder and Add files. The file(s) appear under\nSelected inputs.\n2\nChoose the operation\nExample: Convert / compress video for a smaller MP4, or Convert / extract audio for MP3. The\navailable settings adapt to your choice.\n3\nLeave the output defaults if they suit you\nThe app generates a unique name when blank and normally writes manual results to\nmedia-output. Pick another folder only if needed.\n4\nClick the orange action button\nIt is initially Run FFmpeg and changes to the chosen operation. It becomes available when the\nrequired input count and tools are ready.\nMore detail: examples for every operation\nFORGEAF  /  YTDFORGE\nContents\nNext section\n05  /  27\n"
+    },
+    {
+      "page": 6,
+      "title": "Quick start: supported sites",
+      "image": "/manual/page-06.png",
+      "links": [
+        {
+          "page": 10,
+          "rect": [
+            6.8627,
+            87.3785,
+            53.6881,
+            2.1465
+          ],
+          "label": "Go to Inspect sites & formats"
+        },
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 7,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Get started"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nQuick start: supported sites\nDiscover compatible services and check a link before downloading.\n1\nClick Supported sites in the header. The full list is loaded from your\ninstalled yt-dlp engine.\n2\n3\n4\nActual Desktop 1.1.0: 1,756 extractor entries (not unique sites), and a successful URL check. Counts vary by version.\n2\nSearch the live list\nTry YouTube, Vimeo, Dailymotion, Twitch, TikTok or Facebook. Each service can have multiple\nextractors.\n3\nTry your specific link\nPaste an authorized URL into the check field and click Check URL. This retrieves metadata only.\n4\nReview the result\nA title and available formats indicate successful inspection, not guaranteed download. Broken\nentries, login and region restrictions can affect availability.\nTool readiness: If the app shows FFmpeg ready, continue. Open Diagnostics only if you need to refresh checks or\nrepair missing tools.\nMore detail: site support and official extractor directory\nFORGEAF  /  YTDFORGE\nContents\nNext section\n06  /  27\n"
+    },
+    {
+      "page": 7,
+      "title": "Get started",
+      "image": "/manual/page-07.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 8,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Download media"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nGet started\nInstall once. Reuse working dependencies. Keep everything portable.\nDesktop\nNative Electron window. For the source\npackage, install Node.js 22+ and npm before\nthe first launch.\nWeb\nBrowser interface. Node.js 18+ required;\nNode 22+ recommended. No npm installation\nis needed for Web.\n1\nExtract into a writable folder\nKeep your previous release intact. Do not install inside a restricted system folder; the\nportable application must be able to write tools, downloads, logs and queue data.\n2\nLaunch on your platform\nWindows: double-click start.bat. Linux: open a terminal in the extracted directory and run\nthe commands below. First launch needs internet and disk space.\nchmod +x start.sh\n./start.sh\n3\nWait for setup and check Diagnostics\nTools are detected or acquired automatically. Desktop installs Electron on first launch. Web\nopens the local browser. Subsequent launches reuse working components.\nDependency\nRole\nyt-dlp\nDownload / extractor engine; managed in tools/.\nDeno 2.3+ or Node 22+\nReuses a supported runtime; only installs Deno if needed.\nFFmpeg and FFprobe\nProcessing and inspection. Existing working binaries are\nreused.\nIntegrity and portability\nMissing managed tools are checked against published SHA-256 checksums before installation.\nNo elevation or global PATH changes are required. These are source launch packages, not\nprebuilt installers.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n07  /  27\n"
+    },
+    {
+      "page": 8,
+      "title": "Download media",
+      "image": "/manual/page-08.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 9,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Choose formats & profiles"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nDownload media\nFrom a media URL to a completed file.\nPaste URLs\nOne HTTP(S) URL per line\nSet options\nFormat, folder and profile\nRun queue\nReview progress and log\n1\nStage your links\nPaste into Media URLs. Add to queue stages entries for review; Download URL now\nsubmits directly. Expand playlist / channel loads up to 500 flat entries for review.\n2\nSelect output settings\nChoose format, concurrent downloads, destination and filename template. Folder per video\ngroups outputs into their own directories. Originals you already have are not deliberately\noverwritten.\n3\nStart queue\nClick Start queue. Waiting, running and terminal jobs display in Activity. Completion order\nmay differ from the original submission order. See page 18 for field examples.\nActivity controls\nControl\nBehavior\nPause queue\nHold waiting jobs; active jobs may finish.\nResume\nStart saved waiting jobs again.\nStop active\nCancel active downloads and hold the queue.\nCancel waiting\nCancel entries that have not started.\nClear finished\nHide completed and failed entries; retain files and records.\nCleared history / restore\nShow hidden records and restore them to the main view.\nSelect an activity item to inspect or save its full log and locate its output. Retry failed or cancelled\njobs where offered.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n08  /  27\n"
+    },
+    {
+      "page": 9,
+      "title": "Choose formats & profiles",
+      "image": "/manual/page-09.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 10,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Inspect sites & formats"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nChoose formats & profiles\nSet the desired output before submitting the queue.\nFormat menu\nResult\nVideo - best quality\nBest available quality; combines video and audio tracks\nwhen needed.\nVideo - compatible H.264 / AAC\nRequests widely playable codecs.\nVideo - up to 1080p / 720p\nRequests streams at or below the chosen height when\navailable.\nVideo + audio (separate files)\nKeeps streams separate; no track merge.\nVideo-only stream\nVideo without audio.\nAudio - MP3\nFFmpeg converts audio to MP3.\nAudio - original quality\nRetains the available audio quality.\nProfiles and duplicate protection\nProfiles: apply a built-in profile or save current settings under your own name. Profiles retain\nformat, destination/template where local and embedding/subtitle options. Credentials and\narbitrary flags are not saved in profiles.\nSkip previously queued or completed URLs in the same format: enabled by default,\nincluding cleared history. Common YouTube variants are normalized. Different formats remain\neligible; uncheck to intentionally download again. This is URL comparison, not file hashing.\nOptional data\nMetadata, thumbnails and English subtitles are optional. Availability and required tools depend\non the site and format.\nTrack combining is not clip joining\nA normal video download can automatically combine its audio and video streams. Joining\nmultiple complete videos is an explicit Media Tools operation.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n09  /  27\n"
+    },
+    {
+      "page": 10,
+      "title": "Inspect sites & formats",
+      "image": "/manual/page-10.png",
+      "links": [
+        {
+          "page": 17,
+          "rect": [
+            6.8627,
+            76.4646,
+            40.4304,
+            2.1465
+          ],
+          "label": "Go to Release & support"
+        },
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 11,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Media Tools"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nInspect sites & formats\nKnow what the downloader can do before running a job.\n1\nOpen Supported sites\nSearch the directory generated from the installed yt-dlp extractor list. Refresh list reloads\nentries and shows the installed version/count. One service can have many extractors.\n2\nCheck one URL\nPaste a single permitted media URL in Check a media URL and select Check URL. This reads\nmetadata only; it does not acquire the media.\n3\nInspect formats\nOn the dashboard, use Inspect formats to view the available format IDs, containers,\nresolution / FPS, codecs, sizes when supplied, and notes. Estimated sizes are approximate.\nInspection does not change the format selected for download.\nLogin cookies and advanced options\nLocal users may choose browser cookies or an absolute cookies.txt path when authorized access\nrequires them. Select the appropriate browser. Keep cookies private.\nThe extra-options field accepts only supported safe flags, not unrestricted commands. Remote\nclients cannot request server cookies or arbitrary flags.\nLogs may contain private URLs, file paths or other sensitive data. Review them before sharing.\nA supported extractor is not a guarantee\nSite changes, regional availability, authentication and media permissions can affect any URL.\nDo not bypass access controls or DRM. Save only media you own or have permission to\ndownload.\nOfficial yt-dlp extractor directory (updated upstream; use the in-app list for your installed version):\ngithub.com/yt-dlp/yt-dlp/blob/master/supportedsites.md\nRelease & support: upstream components\nFORGEAF  /  YTDFORGE\nContents\nNext section\n10  /  27\n"
+    },
+    {
+      "page": 11,
+      "title": "Media Tools",
+      "image": "/manual/page-11.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 12,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Join clips or combine tracks"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nMedia Tools\nA separate FFmpeg workstation for existing local or completed files.\nSource files\nBrowse folders, include subfolders or use\nnative file selection on Desktop. Add, remove\nand reorder selected inputs.\nProcessing options\nChoose operation, format, quality, resolution\nand output location. Activity and processing\nlogs remain visible.\nOperation\nPurpose\nMerge video files\nJoin clips sequentially in the displayed order; adjust\nthe order using the up/down controls before merging.\nCombine video + audio\nFirst input supplies video; second supplies audio.\nConvert / compress video\nChange format, size or resolution.\nConvert / extract audio\nExport MP3, M4A, WAV, FLAC, Ogg or Opus.\nRemux container\nCopy streams without re-encoding when compatible.\nExtract original audio track\nCopy first audio stream to MKA.\nTrim video\nCreate a new clip using a selected range.\nRemove audio\nCopy video without its sound.\nExtract still frame\nSave one PNG or JPG at the selected time.\nNormalize audio volume\nNormalize audio to approximately -16 LUFS and\nexport.\nNothing processes automatically\nSelect inputs, configure the operation and press its processing button. Originals stay\nunchanged. See pages 23-26 for field examples and operation recipes.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n11  /  27\n"
+    },
+    {
+      "page": 12,
+      "title": "Join clips or combine tracks",
+      "image": "/manual/page-12.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 13,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Trim, convert & batch"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nJoin clips or combine tracks\nTwo useful operations, with two different purposes.\nClip A\nFirst in the list\nClip B\nSecond in the list\nJoined video\nOne ordered result\n1\nLoad the clips in order\nClick Merge download folder... on the dashboard to load completed videos in original\nsubmission order. Or add files manually in Media Tools. Use the up/down controls beside\nSelected inputs to adjust the final playback order before merging.\n2\nChoose Merge video files\nReview the inputs. Failed or missing download entries may need manual correction. Set\noutput format, filename and folder. Select the merge method below.\nMerge method\nWhen to use it\nAutomatic\nFast lossless concat when compatible; otherwise\nnormalizes and encodes.\nFast - lossless stream copy\nCopies streams without re-encoding. Fails if inputs are\nincompatible.\nCompatibility - re-encode\nNormalizes incompatible inputs for a common format.\nCan take longer.\n3\nRun and inspect the result\nPress Merge video files, wait for completion and select the resulting activity item. Open\noutput folder or Save in network mode.\nCombining a video track and an audio track\nUse Combine video + audio tracks instead of Merge video files. Choose video as the first input\nand audio as the second; the operation creates one file with both tracks. It does not play one\nclip after another.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n12  /  27\n"
+    },
+    {
+      "page": 13,
+      "title": "Trim, convert & batch",
+      "image": "/manual/page-13.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 14,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Use the Web edition remotely"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nTrim, convert & batch\nCreate new outputs without overwriting your originals.\nPreview and visual trim\n1\nSelect one source and preview\nInspect selected file shows codec, duration, bitrate and resolution. Preview / trim opens a\nmedia player. Browser codec support varies; convert an unplayable file to compatible MP4\nor MP3 first.\n2\nMark the range\nSeek to the desired start and click Mark start; seek to the end and click Mark end. Use trim\nrange loads the timestamps into Trim video with accurate re-encoding selected.\n3\nProcess explicitly\nClick Trim video to create the clip. Stream-copy trimming is faster but may align cuts to\nkeyframes rather than exact frames.\nIndependent batch processing\nSelect 2-100 distinct files and a single-input operation, such as conversion, audio extraction,\nremuxing, normalization, frame extraction or trimming.\nChoose Process separately and confirm. The sequential batch uses the same settings and\ncreates one uniquely named output per input. It does not join files.\nStop batch cancels waiting jobs and stops the active one. Closing the overlay does not stop\nprocessing; forced shutdown marks unfinished entries interrupted.\nPresets and chaining\nApply a built-in preset (high-quality MP4, compact 720p, MP3 extraction, normalize WAV or fast\nlossless join), or save custom processing settings. Source paths, output names and timestamps are\nexcluded.\nSelect a completed result. Use result as input selects it for another operation, with a suitable\nsingle-file operation. Choose a new output name and run when ready.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n13  /  27\n"
+    },
+    {
+      "page": 14,
+      "title": "Use the Web edition remotely",
+      "image": "/manual/page-14.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 15,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Storage & activity"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nUse the Web edition remotely\nAuthenticated server-side downloading and client-side delivery.\nSource\nAuthorized media URL\nServer\nYTDForge retrieves it\nClient\nBrowser saves the file\n1\nPrepare the Web server\nInstall Node 18+ and extract the Web package into a writable folder. Use start-network.bat\n(Windows) or start-network.sh (Linux). Read NETWORK_SETUP.txt before enabling access.\n2\nConfigure a trusted connection\nUse an isolated trusted LAN or encrypted VPN; configure HTTPS for protected transport.\nEnter the exact configured origin, bind address and credentials. The launcher generates a\nstrong startup password. Do not forward the service publicly.\n3\nConnect and deliver\nOpen the printed URL on the remote computer and authenticate. Submit an authorized\nYouTube link. Choose Save to this computer after completion, select the finished item, then\nSave file. The browser chooses the final client destination.\nNetwork restrictions\nNetwork mode permits restricted YouTube video / playlist URLs, not arbitrary site fetching. The\nSupported sites directory reflects this restriction.\nNo remote server cookies, arbitrary filesystem paths, custom flags or administrative functions.\nMedia Tools works with completed server files via opaque references.\nShared authentication and a single shared queue: not isolated multi-user hosting. The server\nretains staged files until the operator removes them.\nOperator responsibility\nThe documented network limits include 3 concurrent downloads, 100 queued/active jobs and\nperiodic approximate storage checks. They are not hard quotas. Protect credentials, monitor\nfree disk space and use OS quotas where needed.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n14  /  27\n"
+    },
+    {
+      "page": 15,
+      "title": "Storage & activity",
+      "image": "/manual/page-15.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 16,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Diagnostics & troubleshooting"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nStorage & activity\nWhere files live, how to keep them, and how to migrate.\nPortable root\nWhat it contains\ndownloads/\nDefault completed local downloads.\nmedia-output/\nDefault manual media processing results.\ntools/\nManaged downloader and installed portable media\ntools.\ndata/\nQueue state and portable settings (Desktop\npreferences).\nmedia-data/\nMedia Tools processing history and logs.\nlogs/\nLauncher, application and tool diagnostics.\ncache/\nManaged runtime and dependency caches where\napplicable.\nnetwork-downloads/\nStaged network download files (server only).\nnetwork-media-output/\nNetwork Media Tools results (server only).\nMove or upgrade safely\nExtract each release into a fresh writable folder. Preserve the old release until the new one is\nvalidated.\nCopy your media folders or select existing paths when allowed. Keep older history and logs as a\nseparate backup. Avoid copying node_modules, cached binaries or electron-profile between\nversions and operating systems.\nClear finished hides the activity entries, not the media. Use the file system to manage storage\ndeliberately. Never delete active staging or processing files.\nFind the output\nThe job log and completed Media Tools result show the actual output path. A download folder\nmerge defaults to the selected download folder; manual operations default to media-output/.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n15  /  27\n"
+    },
+    {
+      "page": 16,
+      "title": "Diagnostics & troubleshooting",
+      "image": "/manual/page-16.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 17,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Release & support"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nDiagnostics & troubleshooting\nUnderstand a problem before changing a working setup.\nCheck before repairing\nREADY\nNo warnings\nOpen Diagnostics for version, platform, downloader, FFmpeg, FFprobe, active JavaScript\nruntime source/path, storage status and logs. A working supported Node or Deno is reused.\nRefresh checks detects existing tools without installation. Repair dependencies retries setup.\nUpdate managed tools checks the managed upstream tools; external system runtimes are not\nmodified.\nTool updates require idle downloads and Media Tools. An unsuccessful checksum or version\ncheck is not bypassed; the working runtime is retained where possible.\nSymptom\nRecommended action\nStartup appears stalled\nWait for first-run downloads. Check launcher.log (Web) or\ndesktop.log (Desktop); retry when access returns.\nWeb port in use\nClose other instances or launch on an alternate port\n(example below).\nDownload fails\nInspect the selected job log. Retry or update yt-dlp if\nupstream changes.\nFFmpeg action disabled\nRead the operation hint. Check FFmpeg and FFprobe\nreadiness and required input count.\nMerge takes time\nCheck the merge method; compatibility re-encoding uses\nmore CPU than stream copy.\nPreferences do not persist\nCheck directory permissions or browser storage settings.\nLinux:   PORT=3501 ./start.sh\nWindows: set PORT=3501 && start.bat\nProtect your diagnostics\nSave a diagnostic report when troubleshooting, but review paths, URLs and other private\ninformation before sharing.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n16  /  27\n"
+    },
+    {
+      "page": 17,
+      "title": "Release & support",
+      "image": "/manual/page-17.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 18,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Download input fields"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nRelease & support\nValidation, upstream components, and responsible use.\nDesktop 1.1.0\nVersioned source launch release for Windows\nand Linux. Node.js 22+ and npm are\nprerequisites for the source launcher.\nWeb 1.0.14\nLocal browser and trusted-network workflows\nshare the processing engine. Node.js 18+;\n22+ recommended.\nUpstream components\nComponent\nOfficial project\nyt-dlp\ngithub.com/yt-dlp/yt-dlp\nDeno\ngithub.com/denoland/deno\nFFmpeg and FFprobe\nffmpeg.org\nFFmpeg build source\ngithub.com/FFmpeg-Builds/FFmpeg-Builds\nElectron\nelectronjs.org\nNode.js\nnodejs.org\nRelease validation\nAutomated tests exercise queue behavior, media processing, runtime selection and checksum\nverification with local fixtures and FFmpeg on Linux. Windows Preview 14 diagnostics confirmed the\nruntime reuse behavior. The release archive is not a signed native installer or a claim of universal\nsite compatibility.\nPublic distribution should follow clean-machine Windows and Linux testing against live upstream\ndependencies, native playback checks and a connected npm security audit. Upstream components\nhave their own licenses and release lifecycles; retain the relevant notices if redistributing binaries.\nForgeAF principle\nBuild because we love it. Share because it’s useful. Keep features intentional, preserve the\noriginal media, and report real problems rather than hide them.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n17  /  27\n"
+    },
+    {
+      "page": 18,
+      "title": "Download input fields",
+      "image": "/manual/page-18.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 19,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Filename templates & profiles"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nDownload input fields\nWhat to enter, where files go, and which switches to use.\nInput / control\nWhat to enter and what it does\nMedia URLs\nEnter one complete HTTP(S) address per line. Example:\nhttps://example.org/media/clip.mp4 (illustration only; replace with\nyour authorized address).\nExpand playlist / channel\nPaste one real playlist or channel URL. Example pattern:\nhttps://www.youtube.com/playlist?list=PLAYLIST_ID. Replace the\nplaceholder with its actual ID. Review the returned entries.\nInspect formats / Check URL\nEnter one URL, not a list. Inspect reads available streams and\nmetadata; it does not select a format ID or download the media.\nFormat\nChoose from the eight modes on page 9. Example: Video up to\n720p for a compact copy; Audio - MP3 for audio only.\nSimultaneous downloads\n1-8 locally; up to 3 remotely. Default is 3. Try 1 on a slow\nconnection or 3 for several short clips. This is job count, not video\nquality.\nOutput folder\nDefault downloads. Example: downloads/Training. Desktop can\nalso Browse or enter C:/Media/Training (Windows) or\n/home/user/Videos (Linux). Local Web downloads stay inside the\napp root.\nFilename template\nUse a yt-dlp template, not a folder path. Default: %(title)s.%(ext)s.\nSee page 19 for alternatives.\nDelivery destination\nRemote Web only. Choose Save to this computer after completion\nor Keep on YTDForge server. Both initially stage on the server.\nActivity filter\nChoose All activity, Active & waiting, Completed, Unsuccessful or\nCleared history. Type a title or URL fragment, e.g. lesson, in the\nadjacent search box.\nExample workflow\nEnter two authorized URLs, choose Video up to 720p, set Simultaneous downloads to 2 and\nOutput folder to downloads/Training. Add to queue, review the entries, then Start queue.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n18  /  27\n"
+    },
+    {
+      "page": 19,
+      "title": "Filename templates & profiles",
+      "image": "/manual/page-19.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 20,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Cookies & extra options"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nFilename templates & profiles\nReusable naming patterns and example download profiles.\nFilename template examples\nType exactly in Filename template\nIllustrative result\n%(title)s.%(ext)s\nTraining Demo.mp4 (default; source title and\nactual output extension).\n%(title)s [%(id)s].%(ext)s\nTraining Demo [abc123].mp4 (add the media\nID to reduce collisions).\n%(upload_date)s - %(title)s.%(ext)s\n20261231 - Training Demo.mp4 (date when\nsupplied by the extractor).\n%(id)s.%(ext)s\nabc123.mp4 (short, ID-based names).\n%(title)s [%(format_id)s].%(ext)s\nTraining Demo [137].mp4 (particularly useful\nfor separate stream files).\nUse the final .%(ext)s; missing metadata may appear as NA. No folder paths, separators or \"..\" in\ntemplates. Use Output folder instead.\nCheckboxes and presets\nOption\nWhen to select it\nFolder per video (default on)\nCreates one titled subfolder with the media ID. Turn off for a flat\nfolder of media.\nEmbed metadata\nAdds available title/creator information to the finished file.\nRequires FFmpeg.\nEmbed thumbnail\nEmbeds available artwork where supported. Requires FFmpeg.\nSave English subtitles\nSaves available English subtitle files; not automatic captions by\ndefault.\nSkip duplicates (default on)\nAvoids a previously queued or completed URL in the same\nformat. Clear only to intentionally download again.\nProfiles\nSelect Mobile 720p or MP3 audio, or save settings under a name\nsuch as Training 720p. Reset defaults restores the normal\ndownload options.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n19  /  27\n"
+    },
+    {
+      "page": 20,
+      "title": "Cookies & extra options",
+      "image": "/manual/page-20.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 21,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Advanced option values"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nCookies & extra options\nLocal authentication and safe advanced-option syntax.\nField\nExample / explanation\nCookie source: None\nDefault. Use for publicly available authorized media. No account\ncookies are sent.\nCookie source: Browser\ncookies\nFor media you may access while signed in. Select the browser\non this same computer. Use Firefox, Chrome, Edge, Brave,\nChromium, Opera, Vivaldi or Safari as available; browser/OS\naccess may vary.\nCookie source: cookies.txt file\nChoose this mode only for an existing authorized\nNetscape-format cookie export. Enter the full path, e.g.\nC:/Users/John/Documents/cookies.txt or\n/home/john/private/cookies.txt. Do not paste cookie contents.\nExtra options\nNormally leave blank. Enter approved yt-dlp flags separated by\nspaces; a value follows each value-taking flag. This is not a shell\nor unrestricted FFmpeg command prompt.\nExamples: type these in Extra options\n--limit-rate 5M --retries 5\n--write-info-json --write-description\n--write-subs --sub-langs \"en.*\" --sub-format vtt\n--write-auto-subs --sub-langs \"en.*\"\nThe first example limits download rate and retries. The second saves metadata sidecars. The third\nasks for regular English subtitle tracks in VTT when available; the fourth also requests automatic\nsubtitles. See pages 21-22 for the permitted list.\nPrivate inputs stay private\nCredentials, cookie contents and arbitrary command flags are not included in reusable profiles.\nCookie paths and source URLs can remain in local job records. Never share cookie exports.\nRemote mode disables server cookies and Extra options.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n20  /  27\n"
+    },
+    {
+      "page": 21,
+      "title": "Advanced option values",
+      "image": "/manual/page-21.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 22,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Advanced option switches"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nAdvanced option values\nEvery supported value-taking option, with a sample.\nFlag and sample value\nPurpose\n--sub-langs \"en.*\"\nRequest English subtitle language variants (used\nalongside --write-subs or --write-auto-subs). Example:\n\"en,fr\" for two language codes if available.\n--sub-format vtt\nPrefer VTT subtitle format when offered by the extractor;\nuse with subtitle saving.\n--limit-rate 5M\nLimit the yt-dlp download rate to about 5 MiB/s per\ndownload. Useful when several jobs share a connection.\n--retries 5\nRetry failed downloads up to five times.\n--fragment-retries 5\nRetry failed individual streaming fragments up to five\ntimes.\n--sleep-interval 2\nWait at least two seconds before each download handled\nby yt-dlp.\n--max-sleep-interval 6\nUse with --sleep-interval 2 for a variable wait of two to\nsix seconds.\n--audio-quality 192K\nRequest a nominal 192 kb/s audio conversion bitrate;\napplies when yt-dlp performs supported audio\nextraction, e.g. Audio - MP3.\n--concurrent-fragments 2\nRequest two simultaneous fragments per eligible\nsegmented download. This differs from the main job\nconcurrency control.\nInputs are passed through, not guaranteed\nYTDForge accepts these flag names and a following value that does not begin with a hyphen;\nyt-dlp interprets the value and may reject invalid combinations. Use simple values like those\nshown. Leave blank if uncertain.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n21  /  27\n"
+    },
+    {
+      "page": 22,
+      "title": "Advanced option switches",
+      "image": "/manual/page-22.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 23,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Media Tools input paths"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nAdvanced option switches\nEvery supported standalone switch, grouped by purpose.\nStandalone switch\nPurpose\n--embed-thumbnail\nEmbed available thumbnail artwork; requires suitable\noutput and processing tools.\n--add-metadata / --embed-metadata\nRequest embedding of available metadata. These are\nalternatives; use one.\n--write-thumbnail / --write-all-thumbnails\nSave one thumbnail or all available thumbnails as\nseparate files.\n--write-description / --write-info-json\nSave description text and/or structured metadata as\nsidecar files. JSON can contain private URLs.\n--write-subs / --write-auto-subs\nDownload regular subtitles and/or available\nautomatic captions. Use --sub-langs and --sub-format\nas needed.\n--embed-subs\nEmbed supported subtitles into a compatible video\ncontainer; availability varies.\n--no-mtime\nDo not set the downloaded file modification time from\nthe source timestamp.\n--no-overwrites\nPreserve existing output files. Already requested by\nYTDForge.\n--no-continue\nDo not resume a partial download; restart rather than\ncontinuing it.\n--restrict-filenames\nUse restricted filename characters. Useful for simpler\nportable paths.\n--windows-filenames\nUse Windows-compatible filenames; already\nrequested by YTDForge.\n--no-part\nWrite without the normal .part suffix. An incomplete\nfile can resemble a finished one; prefer leaving this\noff.\nExample combinations\nFor sidecars: --write-description --write-info-json. For portable names: --restrict-filenames. Do\nnot paste the slash separators from this table; they distinguish alternative switches.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n22  /  27\n"
+    },
+    {
+      "page": 23,
+      "title": "Media Tools input paths",
+      "image": "/manual/page-23.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 24,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Processing settings"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nMedia Tools input paths\nFind, select, reorder, inspect and name local files.\nInput / control\nWhat to enter / example\nBrowse a folder\nEnter downloads, media-output, downloads/Training,\nC:/Media/Clips (Windows) or /home/john/Videos/Clips (Linux).\nRelative paths start at the application root. Click Go.\nGo / Up / Refresh files\nGo lists the chosen folder; Up lists the parent; Refresh rereads\nthe current listing. Click Open beside a folder or Add beside a file.\nInclude files in subfolders\nEnable to find videos inside per-video download folders. If the\nlisting limit is reached, narrow the folder.\nOr enter a media file path\nExample: downloads/Training/intro.mp4 or\nC:/Media/Clips/intro.mp4. Enter one existing local media path,\nthen Add. Desktop Choose files... supports native multi-selection.\nSelected inputs\nClick Add for each desired file. Move up/down to set order:\nintro.mp4, lesson.mp4, outro.mp4. Remove or Clear removes\nselection only, not source files.\nLoad download order\nReplaces selection with completed matches in original\nsubmission order. Wait for all downloads to finish; review missing\nfiles and reorder if desired.\nInspect selected file /\nPreview / trim\nSelect exactly one media file. Inspect shows streams and\nduration; Preview allows playback and time marking.\nOutput filename (no\nextension)\nExample: Training-Complete. With MP4 selected, result is\nTraining-Complete.mp4. Leave blank for an automatic name. Use\nup to 120 characters. No paths or reserved filenames.\nOutput folder\nDefault media-output. Example: media-output/Training or\nD:/Exports on Windows; /home/john/Exports on Linux. Choose a\ndedicated writable folder outside internal directories.\nRemote Web mode\nBrowse/select completed server downloads or previous server processing results; arbitrary\npaths and output folder fields are unavailable. Select the finished job and Save the file to the\nclient.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n23  /  27\n"
+    },
+    {
+      "page": 24,
+      "title": "Processing settings",
+      "image": "/manual/page-24.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 25,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Time inputs & trimming"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nProcessing settings\nFormat, quality, resolution, merge and encoding controls.\nInput / control\nWhat to choose / example\nOperation\nChoose one of ten operations. The fields change according to the\naction. Example: Convert / compress video for one source; Merge\nvideo files for several sequential clips.\nOutput format\nMP4/MOV for compatible video; MKV for flexible containers;\nWebM for VP9/Opus; AVI for older players; TS for compatible\nstream copy. MP3/M4A/Ogg/Opus for compressed audio;\nWAV/FLAC for lossless output; MKA for original audio; PNG/JPG for\nstills. Only available formats are shown.\nQuality: High / Balanced /\nSmaller file\nFor H.264 re-encoding, these use CRF 18/23/28. For lossy audio\nconversion, nominal bitrate is 256/192/96 kb/s. WAV/FLAC\npreserve decoded audio, not lost source quality. Copy operations\ndo not change quality.\nResolution\nKeep original (default), 1080p, 720p or 480p. For video\nre-encoding, sets output height, preserving aspect ratio; no\nautomatic downscale-only guarantee. Stream copy ignores\nscaling.\nMerge method: Automatic\nChecks stream compatibility; copies matching clips or re-encodes\nmixed inputs. Recommended default. Example: phone clip plus\nscreen recording, MP4.\nMerge method: Fast\nLossless stream copy; up to 500 compatible inputs. Incompatible\nclips fail, not silently re-encode.\nMerge method: Compatibility\nRe-encodes up to 20 clips per operation to MP4, MKV or MOV.\nKeep original uses first clip dimensions; output fits clips with\npadding as needed and uses 30 fps.\nRe-encode instead of copying\nFor combining separate video/audio tracks: leave unchecked for\nstream copy; check if codecs are incompatible. This changes\nquality and requires more processing time.\nStop at shorter track\nOnly for Combine video + audio. A 60-second video with\n45-second audio stops at about 45 seconds when checked.\nUnchecked allows the longer track to continue.\nAutomatic joining uses quality/resolution only if it falls back to re-encoding. Choose Compatibility to\nforce conversion to a specified resolution. For precise trim timing, see page 25.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n24  /  27\n"
+    },
+    {
+      "page": 25,
+      "title": "Time inputs & trimming",
+      "image": "/manual/page-25.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 26,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Processing recipes"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nTime inputs & trimming\nEnter seconds or clock times; create clips and stills.\nRecognized time inputs\nType into time field\nMeaning\n0\nBeginning of media.\n12.5\n12.5 seconds (decimal seconds).\n00:00:12.500\nSame timestamp in hours:minutes:seconds.\n01:30\n1 minute, 30 seconds.\n00:02:15\n2 minutes, 15 seconds.\n01:05:30\n1 hour, 5 minutes, 30 seconds.\nExample: create a 30-second segment\n1\nChoose Trim video\nAdd a video longer than one minute. Choose MP4 as the output format and enter Start /\nframe time = 00:00:30.\n2\nEnter Trim end\nEnter 00:01:00. This is the absolute timestamp, not a duration. The difference between end\nand start is 30 seconds. Use a later end that does not exceed the media duration.\n3\nChoose precision\nCheck Re-encode for accurate trim, select Balanced and Keep original, and enter Output\nfilename = lesson-clip. Unchecked uses faster, keyframe-limited stream copy.\nExample: extract one still frame\nChoose Extract still frame, set Output format = PNG or JPG, enter Start / frame time = 12.5 and\nOutput filename = screenshot-12s. Trim end is not used. The timestamp must be within the video\nduration.\nVisual alternative\nPreview / trim, seek and click Mark start / Mark end. Use trim range fills fields and enables\nre-encoding. Review the timestamps and run Trim video. Negative times and an end before the\nstart are invalid.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n25  /  27\n"
+    },
+    {
+      "page": 26,
+      "title": "Processing recipes",
+      "image": "/manual/page-26.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        },
+        {
+          "page": 27,
+          "rect": [
+            48.0392,
+            94.8232,
+            12.4183,
+            2.399
+          ],
+          "label": "Go to Network & reusable settings"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nProcessing recipes\nConcrete settings for all ten operations.\nOperation / source count\nSample input settings and result\nMerge video files (2-500)\nintro.mp4, lesson.mp4, outro.mp4; reorder with up/down; MP4,\nAutomatic, Balanced, Keep original. Name: training. Result: one\nsequential video. Re-encode limit is 20.\nCombine video + audio\n(exactly 2)\n1: silent.mp4; 2: narration.m4a. MP4, copy when compatible,\nStop at shorter track if desired; name: narrated. Replaces the\nchosen video's audio with input two.\nConvert / compress video (1)\nsource.mov; MP4, Smaller file, 720p; name: mobile. Result:\nre-encoded compact MP4.\nConvert / extract audio (1)\nlesson.mp4; MP3, Balanced; name: lesson-audio. First audio\nstream converted to MP3.\nRemux container (1)\nsource.mkv containing compatible H.264/AAC; MP4; name:\nlesson-remux. Copies streams unchanged; incompatible codecs\nfail.\nExtract original audio track (1)\nclip.mp4; MKA is fixed; name: original-audio. Copies first audio\nstream without re-encoding.\nTrim video (1)\nsource.mp4; start 15, end 45; MP4, accurate re-encode; name:\nsegment. Result: 30-second clip.\nRemove audio (1)\nlecture.mp4; MP4; name: silent. Copies video stream only.\nExtract still frame (1)\nsource.mp4; PNG, time 00:00:10; name: snapshot. One image.\nNormalize audio volume (1)\nspeech.wav; WAV; name: speech-normalized. Normalizes\nperceived loudness toward -16 LUFS and exports audio.\nProcess separately\nFor a batch, select 2-100 distinct files and a single-input operation. Example: three MOV clips,\nConvert video, MP4, 720p, Smaller file. Click Process separately; each gets a unique output.\nNever use this when you intend one merged video.\nFORGEAF  /  YTDFORGE\nContents\nNext section\n26  /  27\n"
+    },
+    {
+      "page": 27,
+      "title": "Network & reusable settings",
+      "image": "/manual/page-27.png",
+      "links": [
+        {
+          "page": 2,
+          "rect": [
+            35.4575,
+            94.8232,
+            9.1503,
+            2.399
+          ],
+          "label": "Go to Contents"
+        }
+      ],
+      "text": "YTDForge\nFORGEAF  /  USER MANUAL\nNetwork & reusable settings\nExample server inputs and profile/preset fields.\nNetwork launcher examples (Web operator only)\nField / setting\nExample and meaning\nServer origin\nhttp://192.168.1.50:3500 (trusted LAN example only). Use the\nreal private server IP and configured port. Exact scheme, host\nand port must match.\nBind address\n192.168.1.50 for that private interface; 127.0.0.1 behind a local\nHTTPS reverse proxy. Do not expose an unrestricted public\nlistener.\nPort\n3500 (default). If occupied, choose 3501 and include that port in\nthe origin.\nUsername / password\nUsername ytdforge; launcher generates a strong private startup\npassword. Custom administrator passwords must be at least 16\ncharacters. Never put passwords in URLs.\nTrust HTTP confirmation\nOnly confirm when on a trusted isolated network or encrypted\nVPN. Plain HTTP itself is not encrypted. Prefer HTTPS. Follow\nNETWORK_SETUP.txt for certificate and administrator settings.\nProfile and preset inputs\nField\nExample / action\nSaved profile\nChoose Compatible MP4 or Mobile 720p for downloads; High\nquality MP4, Compact 720p MP4, MP3 extraction, Normalize WAV\nor Fast lossless join in Media Tools. Apply selected.\nSave current settings as\nEnter a unique name up to 60 characters, e.g. Training - Mobile.\nSave profile; confirm to replace an existing custom name. Up to\n50 custom profiles per type.\nProcessing presets\nRetain operation, output format, quality, resolution, merge\nmethod and relevant checkboxes. Source paths, output names\nand timestamps are not retained.\nManual search\nEnter a field or keyword such as timestamps, filename template,\nor Re-encode to jump to a matching section.\nFORGEAF  /  YTDFORGE\nContents\n27  /  27\n"
+    }
+  ]
+}

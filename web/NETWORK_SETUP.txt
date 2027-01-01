@@ -1,0 +1,99 @@
+YTDForge 1.0.14 Web | Network delivery
+====================================
+
+WHAT IT DOES
+Computer A (YouTube/source) -> Computer B (YTDForge server) -> Computer C
+(the remote user's browser). The server fetches the authorized media,
+then the browser receives the completed file as an ordinary download.
+No Node.js, yt-dlp, Deno or FFmpeg is needed on Computer C.
+
+1. On the server, install Node.js 18+; first-run setup checks and prepares missing tools, including FFmpeg and FFprobe.
+2. Extract YTDForge-1.0.14-web to a writable folder.
+3. For an isolated trusted LAN/VPN test:
+   Windows: double-click start-network.bat.
+   Linux: chmod +x start-network.sh && ./start-network.sh
+4. Enter the browser URL (usually http://SERVER-IP:3500), confirm the
+   actual server bind address, and explicitly confirm trusted HTTP only
+   if all traffic is on a trusted isolated network or encrypted VPN.
+   The launcher generates a strong one-time startup password and prints
+   the username and password on your local server console. Keep private.
+5. On the remote computer, open the exact URL shown. Enter the credentials.
+   If connection fails, confirm that the firewall permits TCP 3500 ONLY
+   from the trusted client or VPN subnet; do not forward it on a router.
+6. Paste a YouTube video/playlist URL that you are authorized to save.
+   Select format and "Save to this computer after completion", submit it,
+   select the completed item, then click Save file. The browser's normal
+   download settings determine the destination (or enable Ask where to
+   save each file). "Keep on YTDForge server" retains the same staged
+   file; you can also retrieve it later from the activity item.
+7. Downloads can be resumed via standard HTTP Range requests where the
+   browser supports resumable downloads. The server does not delete media
+   after transfer: the operator must manage retention deliberately.
+
+HTTPS / ADMINISTRATOR MODE
+Use a trusted private network or encrypted VPN; do not publish this
+prototype directly to the Internet or allow arbitrary users. Plain HTTP
+has no transport encryption and the Basic credentials are not protected
+by HTTP itself. For access outside a private network, use an authenticated
+VPN and HTTPS. A reverse proxy must preserve the exact Host header, the
+request origin and Basic Authorization, and proxy only from an approved
+network. Do not add a public proxy that bypasses these restrictions.
+
+For unattended deployment set these environment variables, then run
+node network-launch.js (or node server.js if tools already prepared):
+  PORT=3500
+  YTDFORGE_NET_ORIGIN=https://ytdforge.example.internal
+  YTDFORGE_NET_BIND=127.0.0.1
+  YTDFORGE_NET_USER=ytdforge
+  YTDFORGE_NET_PASSWORD=<strong private password, min 16 characters>
+The launcher enables network mode. For direct server.js startup also set
+YTDFORGE_NETWORK=1.
+Use a properly configured HTTPS reverse proxy for the above localhost
+backend. Optionally supply YTDFORGE_TLS_CERT and YTDFORGE_TLS_KEY paths
+to a trusted full-chain PEM certificate and PEM key for direct HTTPS.
+With direct TLS the configured origin must use https:// and the bind
+address may be your LAN/VPN address. Never pass a password via a URL.
+For the explicit trusted HTTP testing case use
+YTDFORGE_TRUSTED_NETWORK_HTTP=1 and an http:// origin.
+The app refuses mismatching hosts or origins. Use exactly the configured
+origin including scheme and port. Use a unique strong password, protect
+the server account and rotate credentials if shared inadvertently.
+
+LIMITS & SAFETY
+This is initially a single trusted operator's shared queue, NOT isolated
+multi-user hosting. Anyone who signs in can see that queue and its
+completed files, and control downloads. Do not share the password with
+untrusted parties. There are no separate user accounts or per-user ACLs.
+Remote mode accepts a restricted set of HTTPS YouTube video/playlist URLs.
+Server cookie access, arbitrary site URLs, custom flags, arbitrary
+filesystem paths, folder opening, diagnostics/admin tool updates and
+shutdown are blocked in network mode. The local browser edition retains
+its full feature set. Server-side extractor access is still a powerful
+network capability; run under a dedicated unprivileged user, isolate it
+from sensitive internal services and use outbound network restrictions
+where appropriate. No DRM removal or access-control bypass is provided.
+Only download media that you have permission to save.
+
+Limits: up to 3 concurrent downloads, 100 queued/active jobs, 2 GiB
+approximate per-job staging check and 10 GiB aggregate staging check.
+Background checks are periodic (not hard filesystem quotas), so use an
+OS/disk quota and monitor free space. A job that keeps running beyond one
+hour is stopped. For server storage cleanup, stop the network server
+first and remove only the known unneeded directories under
+network-downloads/<job ID>. Removing files does not remove history.
+Do not place symlinks or unrelated files in network-downloads/.
+Storage is separated from local mode:
+  network-data/queue.json       | network-jobs/<ID>/job.log
+  network-logs/application.log | network-downloads/<ID>/completed files
+Run local and network modes on different ports if needed. Avoid running
+two network instances against the same directory. Updates/configuration
+are performed locally by the server operator.
+
+Validation: simulated downloader and HTTP tests verified auth, origin
+guard, isolation, transfer contents, range requests and path restrictions.
+Actual YouTube extraction, Windows folder opening and real two-machine
+testing still need confirmation. Do not treat this as Internet-hardened
+production hosting until the deployment has had a proper security review.
+
+Media Tools now accepts completed server downloads and earlier media outputs
+only; see MEDIA_TOOLS.txt for processing, retention and additional limits.

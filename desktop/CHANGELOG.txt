@@ -1,0 +1,175 @@
+1.1.0 Desktop source release
+- Added a 13-page ForgeAF user manual with clickable PDF contents and bookmarks.
+- Added an offline Documentation overlay with search, navigation, zoom, text view and PDF download.
+- Preserved existing download and Media Tools workflows.
+
+1.1.0-preview.14 — Runtime detection and checksum verification improvements
+- Reuse a supported existing Deno or Node runtime before downloading another.
+- Recognize Windows PowerShell SHA-256 checksum output and UTF-16 BOMs.
+- Validate archive checksum and runtime version before replacing managed Deno; preserve the working runtime if an update fails.
+- Diagnostics reports selected runtime source and version; missing runtime or failed update is reported explicitly.
+
+1.1.0-preview.13 Desktop — Studio milestone
+- Automatic portable FFmpeg/FFprobe setup, verified archives, repair/update.
+- Searchable installed extractor directory, URL check, format inspector.
+- Download profiles and duplicate protection.
+- Media playback, visual trimming, processing presets and independent batch queue.
+- User guide and expanded regression tests.
+
+YTDForge 1.0.0 | Release notes
+==============================
+
+Functionality
+- Server-owned concurrent queue (1–8 workers), persistent job records, and
+  clear active/waiting/completed/unsuccessful states.
+- Pause is consistent across Windows and Linux: do not launch new jobs.
+  Stop cancels active processes and pauses dispatch; it cannot trigger a
+  format retry or start later queued jobs.
+- Persistent, independently selectable per-job logs and retry controls.
+- Lightweight playlist expansion with titles, duplicate prevention, and a
+  500-item request limit; support for multiple pasted URLs.
+- Best, compatible, resolution-limited video, MP3 and original audio modes.
+- Optional per-video folders with ID suffix, metadata, thumbnails and
+  English subtitles. FFmpeg-aware validation and format selection.
+- Diagnostics, update/refresh tools, report export, application logs, close
+  application, and ready-before-browser-launch checks. No npm dependency
+  installation. Current managed yt-dlp/Deno bootstrap retained.
+- Browser request token, loopback-only server, origin validation, validated
+  URLs/paths and a documented advanced-option allowlist.
+- Light/dark themes, visible version, equal-width configuration and activity
+  panels, corrected HTML hierarchy, accessible labels and status messages.
+
+Verification
+- Offline mock downloader integration: passed.
+- Fast jobs, concurrent jobs, failed format fallback, DRM classification,
+  pause/stop, waiting job recovery, retry, log retrieval, safe input checks,
+  metadata preview and playlist expansion exercised.
+- HTML hierarchy, duplicate ID and label/JavaScript reference checks passed.
+- JavaScript parser, Linux shell launcher and package JSON checks passed.
+- Linux launcher smoke test with mock tools: ready detection, HTTP UI,
+  and clean shutdown passed.
+- Chromium rendering could not run because the workspace's Chromium
+  executable is incomplete. Windows launch behavior, real yt-dlp
+  downloads, first-launch tool provisioning and actual site compatibility
+  remain to be verified on a target machine.
+
+Compatibility notes
+- Install 1.0.0 separately; old downloads and log files are not changed.
+- Queue history begins with this release. Old logs are not automatically
+  imported. Existing downloads may be copied manually.
+- Arbitrary executable or filesystem-changing yt-dlp flags are blocked.
+- The API has been replaced by the server-managed queue interface.
+
+1.0.1 Web
+- Windows folder opening now uses a literal-path native shell invocation,
+  reports actual errors, and logs failures; Linux preserves xdg-open.
+- Local Web mode remains the default. Opt-in authenticated Network mode
+  uses a separate queue, restricted YouTube URLs, job storage, browser
+  delivery, and bounded staging; see NETWORK_SETUP.txt.
+- Network integration test passed using simulated media.
+- First live Windows opener test and two-machine delivery test pending.
+
+1.1.0 Desktop Preview 1
+- Electron desktop shell with dedicated loopback backend, native folder
+  picker, native folder opener, and a startup screen for managed tools.
+- Separate writable user-data root; user can choose an absolute output
+  directory. Shared Web 1.0.1 queue/download core remains unchanged.
+- Windows NSIS + portable and Linux AppImage build configurations.
+- Desktop backend test passed with simulated downloader, including
+  validated native paths and separate queue storage.
+- Electron itself, native GUI behavior and compiled builds still require
+  validation on target systems; this package is a source-based preview.
+
+1.1.0 Desktop Preview 2
+- Same FFmpeg Media Tools and explicit merge opt-in as Web 1.0.2.
+- Native multi-file picker and native output-directory picker for media.
+- Close App respects active Media Tools operations. Processing history
+  and logs live in the Desktop writable data root.
+- Actual FFmpeg integration tests passed; Electron runtime and Windows
+  GUI testing are still pending.
+
+1.1.0 Desktop Preview 3
+- Same session-persistent merge opt-in as Web 1.0.3. Merging is off at
+  startup and after Reset defaults. Polling never clears a selection.
+- Native right-click Undo, Redo, Cut, Copy, Paste and Select All in editable
+  fields, including Media Tools; Copy for selected read-only job/log text.
+
+1.1.0 Desktop Preview 4
+- Portable source, Windows portable EXE, and Linux AppImage use their own
+  application directory for downloads, Media Tools output and persistent
+  runtime data. No silent AppData fallback when the folder is unwritable.
+- Electron profile, session, logs and managed caches are local to that root.
+- Settings/theme/drafts persist using a dedicated JSON file regardless of
+  the backend's loopback port; merging remains off at startup.
+- Native folder selection saves relative paths inside the application root.
+- Previous Preview 3 AppData is not automatically migrated or deleted.
+- Web 1.0.3 is unchanged.
+
+1.1.0 Desktop Preview 5
+- Added Merge video files directly in download Activity. It opens the FFmpeg
+  join operation with subfolder discovery, manual file selection and order,
+  editable Merged-*.mp4 output name and download-folder destination.
+- Renamed the per-download checkbox to Combine video + audio tracks.
+- True sequential video merging now handles mixed-silence clips and
+  retains the first clip's orientation/canvas by default when normalizing.
+- Full completed result path shown. Originals remain unchanged;
+  processing only runs on explicit confirmation.
+
+1.1.0 Desktop Preview 6
+- Merge download folder loads completed videos in original queue submission
+  order using exact final output paths. Earlier download logs are supported,
+  including exact relative-path recovery after a portable folder upgrade.
+- Automatic joining prefers FFmpeg concat and lossless stream copying;
+  Fast and Compatibility modes are available. Actual merge method logged.
+- Unresolved inputs and incomplete downloads are reported, not guessed.
+  No unrelated folder files or previous media results are included.
+- Fast joins support up to 500 inputs; normalization supports 20 at a time.
+
+1.1.0 Desktop Preview 7
+- Removed redundant Combine video + audio tracks checkbox and obsolete
+  preference. The Format dropdown controls how each download is handled.
+- Standard video formats automatically combine best matching tracks
+  using FFmpeg when available. Without it, request a matching single-file
+  format and warn in the UI and job log. MP3 still requires FFmpeg;
+  optional embedding is skipped with a clear warning if unavailable.
+- Explicit video-only, separate-track and audio formats remain unchanged.
+  Merge download folder is still independent and manual.
+
+1.1.0 Desktop Preview 8
+- Fixed extra closing HTML tag in the FFmpeg Media Tools overlay that
+  caused output settings and activity/log sections to fall outside the
+  processing column.
+- Output name, folder, Run/Stop, processing history, results and log now
+  stay in the right column below Processing options. Compact paired
+  format/method selectors use available space; source and selected files
+  remain on the left. No downloader or FFmpeg behavior changed.
+
+Desktop 1.1.0 preview 9 | Compact workspace
+- Equal-height main panels with smaller gutters, controls, status cards and
+  bounded, independently scrollable job and log regions.
+- Media Tools uses a fixed-height two-column workspace with a persistent
+  header, flexible file lists, compact output fields and local scrolling.
+- Narrow Media Tools windows stack their columns; main dashboard retains
+  its minimum width instead of squeezing controls.
+- Existing queue, media processing, file paths and network behavior preserved.
+
+Desktop 1.1.0 preview 10 | Full-height Media Tools and activity clearing
+- Taller, viewport-bounded Media Tools; equal columns and expanding internal
+  log. File lists, processing history and log scroll within their own regions.
+- High-contrast filled buttons in dark and light themes; output actions prominent.
+- Clear finished activity with restorable history; no file or log deletion.
+
+Desktop 1.1.0 preview 11 | Result-to-input workflow
+- Use result as input validates the output, replaces the source selection with
+  confirmation, chooses the appropriate one-file video or audio operation,
+  and creates a fresh output name; nothing is processed until Run is clicked.
+- Action buttons show their exact operation and explain disabled states.
+- Still images remain savable but are not supported as processing inputs.
+
+Desktop 1.1.0 preview 12 | Full-screen dashboard and ForgeAF branding
+- Wider dashboard (up to 1920 CSS pixels), equal panels and a viewport-filling
+  layout. The pending URL list, activity queue and job log expand vertically.
+- Slightly larger dashboard controls and typography; short windows retain
+  compact fallback sizing and accessible page scrolling.
+- Unified subtitle: A ForgeAF Product · Video Download & Media Processing Studio.
+- Media Tools, download behavior, portable paths and dependencies unchanged.

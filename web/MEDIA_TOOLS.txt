@@ -1,0 +1,106 @@
+See YTDForge-User-Guide.md for the new preview, visual trimming, presets and batch operations.
+
+YTDForge | FFmpeg Media Tools
+=============================
+
+The Media Tools button opens a dedicated overlay within the application.
+No operation is initiated automatically. FFmpeg AND FFprobe are required;
+install them on the host's PATH or configure FFMPEG_PATH / FFPROBE_PATH.
+Diagnostic Refresh checks can detect a newly installed executable.
+
+DOWNLOAD FORMAT POLICY
+Normal video formats automatically request the best matching video/audio
+streams and combine separate tracks with FFmpeg as necessary. Without
+FFmpeg they request a pre-combined video matching the selected format
+and report the fallback. The dedicated Video + audio (separate files)
+format downloads both tracks without merging; Video-only and audio
+formats also retain their individual behavior. MP3 requires FFmpeg;
+optional metadata/thumbnail embedding is skipped with an explicit log
+warning without it. Multiple downloaded videos are never joined
+automatically. Merge download folder is a separate explicit action.
+
+USING MEDIA TOOLS
+1. Click Media Tools in the top header.
+2. Browse local files or paste a local media path. Desktop supports a
+   native multi-file picker. In Network mode, only completed server
+   downloads and earlier media outputs are listed.
+3. Add source files to Selected inputs. Use up/down arrows to reorder.
+   To inspect a file, select exactly one input and click Inspect.
+4. Choose an operation, format, quality and any relevant options.
+5. Enter a new output name (or leave it blank for an automatically
+   generated unique name) and select the output folder. By default
+   local results go under media-output/ in the application data root.
+6. Press Run FFmpeg (or Merge video files for sequential clips). Press Stop processing to cancel a running job.
+   A completed result can be opened or used as another input. Network
+   results can be transferred to the remote browser via Save.
+7. Closing the overlay does not stop processing. Close App is disabled
+   while media processing is active; stop it first or wait.
+
+OPERATIONS
+Merge video files: ordered sequential join; Automatic mode defaults
+  to lossless stream copy for compatible inputs, re-encoding otherwise. Streams
+  must match for lossless join. Normalization standardizes resolution,
+  30 fps, H.264 and AAC, and inserts silent audio in clips that lack it
+  if other clips contain audio.
+Combine video + audio tracks: video source first, audio source second.
+  Defaults to lossless stream copy. Optionally re-encode to supported
+  codecs and/or stop at the shorter input track.
+Convert/compress video: MP4, MKV, WebM, AVI or MOV; quality and resolution
+  options. WebM uses VP9/Opus, AVI MPEG-4/MP3, others H.264/AAC.
+Convert/extract audio: MP3, M4A, WAV, FLAC, OGG or Opus.
+Remux container: copy video/audio without re-encoding. Codec and container
+  compatibility is required; subtitles are not included in this tool.
+Trim: start and end in seconds or HH:MM:SS. Copy is keyframe-limited;
+  select Re-encode for accurate trimmed boundaries.
+Remove audio: copy the first non-cover video stream without audio.
+Extract original audio track: copy first audio track to an MKA container.
+Extract still frame: choose timestamp and PNG or JPEG output.
+Normalize audio: export an approximately -16 LUFS audio track.
+Inspect: file container, duration, size, bitrate and stream details.
+Some FFmpeg distributions may lack particular encoders; failures are
+reported in the processing log without silently choosing another format.
+
+SAFETY & STORAGE
+Original sources are not modified; outputs are new files and existing
+filenames are refused. Temporary output is removed on ordinary failure or
+cancellation. Persistent media activity/logs are in media-data/; no
+multiple simultaneous Media Tools processes (CPU/disk protection).
+Network tools do not permit client paths, server file pickers, arbitrary
+FFmpeg switches or remote uploads. Input is restricted to that edition's
+completed job files; output is isolated in network-media-output/<job ID>
+and authenticated downloads remain available until manually removed by the
+server operator. The network media processor has a 2 GiB approximate
+per-result and 4 GiB aggregate staging check plus one-hour time limit.
+Use filesystem quotas, dedicated unprivileged user, trusted LAN/VPN and
+HTTPS as described in NETWORK_SETUP.txt. Do not expose to untrusted users.
+Media Tools and download queues may run independently; one FFmpeg media
+operation at a time. Use only material you are authorized to process.
+
+VALIDATION
+Tests use actual local FFmpeg/FFprobe and generated silent, solid-colour
+media fixtures. Lossless join, normalized join, merge, video/audio
+conversion, accurate trim, remux, mute, audio-track extraction, frame
+capture, normalization, inspection, existing-output refusal, source
+preservation, processing cancellation, network isolation, authenticated file delivery, and the
+automatic format-driven track selection and FFmpeg fallback were verified. Windows GUI
+and actual target-machine Electron tests remain pending.
+
+MERGE DOWNLOAD FOLDER
+1. Set the download output folder as usual and finish the queue.
+2. Click Merge download folder in Activity. Completed jobs are matched to
+   their actual final video paths and loaded in original submission order.
+   New jobs record the final path; earlier jobs are matched from logs.
+   Keep data/queue.json and jobs/ with the downloads when upgrading.
+3. Confirm the prefilled order and the Merged-*.mp4 destination, then click
+   Merge video files. No manual file selection is needed for matched jobs.
+   Pending downloads must finish first. Missing or ambiguous entries are
+   flagged; merging a partial selection requires explicit confirmation.
+4. Automatic (default) uses lossless concat for compatible streams or
+   normalization when necessary. Fast prevents re-encoding; Compatibility
+   forces it. Stream-copy joins support up to 500 inputs; normalization
+   is limited to 20 inputs per job to avoid excessive resource use.
+5. Output defaults to the download folder (server result in network mode).
+   The originals and prior merged files remain untouched. A complete
+   output path and Open output folder (or Save file) are available.
+   
+Media Tools remains available for manual selection and custom ordering.

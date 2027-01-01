@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YTDForge 1.1.0</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+ <div class="brand"><img src="/icon.svg" width="40" height="40" alt=""><div><div class="title">YTD<span>Forge</span> <small id="appVersion">1.1.0 Desktop</small></div><div class="subtitle"><span id="editionLabel">A ForgeAF Product · Video Download &amp; Media Processing Studio</span></div></div></div>
+ <div class="head-actions"><div id="health" class="health">Connecting…</div><button id="manualOpen" class="btn" title="Open the offline YTDForge user manual">Documentation</button><button id="sitesOpen" class="btn">Supported sites</button><button id="mediaTools" class="btn primary" title="Open FFmpeg Media Tools">Media Tools</button><button id="theme" class="btn quiet" title="Switch light/dark theme">Light mode</button><button id="diagnostics" class="btn quiet">Diagnostics</button><button id="closeApp" class="btn quiet">Close app</button></div>
+</header>
+<main>
+ <section class="panel setup">
+  <div class="section-head"><h1>New download</h1><span id="draftCount" class="muted">0 URLs ready</span></div>
+  <label for="urls">Media URLs</label><textarea id="urls" rows="3" placeholder="Paste one or more URLs, one per line"></textarea>
+  <div class="row wrap"><button id="add" class="btn primary">Add to queue</button><button id="playlist" class="btn">Expand playlist / channel</button><button id="preview" class="btn">Inspect formats</button></div>
+  <div id="previewBox" class="notice hidden"></div>
+  <div class="block">
+    <div class="section-head"><h2>Ready to submit</h2><button id="clearDraft" class="btn small quiet">Clear</button></div>
+    <div id="draftList" class="draft-list"><div class="empty">Add a URL or expand a playlist.</div></div>
+  </div>
+  <div class="section-head options-heading"><h2>Download settings</h2><button id="downloadProfiles" class="btn small">Profiles</button><button id="reset" class="btn small quiet">Reset defaults</button></div>
+  <div class="grid2"><div><label for="mode">Format</label><select id="mode"><option value="video">Video · best quality</option><option value="video-compatible">Video · compatible H.264 / AAC</option><option value="video-1080">Video · up to 1080p</option><option value="video-720">Video · up to 720p</option><option value="video-separate">Video + audio (separate files)</option><option value="video-only">Video-only stream (no audio)</option><option value="audio-mp3">Audio · MP3</option><option value="audio-best">Audio · original quality</option></select></div><div><label for="concurrency">Simultaneous downloads</label><select id="concurrency"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div></div>
+  <div id="localPaths" class="grid2"><div><label for="outDir" id="outLabel">Output folder (relative)</label><div class="row path-row"><input id="outDir" value="downloads"><button id="chooseFolder" class="btn small hidden">Browse…</button></div></div><div><label for="template">Filename template</label><input id="template" value="%(title)s.%(ext)s"></div></div><div id="remoteTarget" class="hidden"><label for="target">Delivery destination</label><select id="target"><option value="client">Save to this computer after completion</option><option value="server">Keep on YTDForge server</option></select><p class="hint">The server downloads to its own job folder first. Completed files can be transferred to this browser.</p></div>
+  <div class="check-grid"><label id="folderOption"><input id="folderPerVideo" type="checkbox" checked> Folder per video</label><label><input id="metadata" type="checkbox"> Embed metadata</label><label><input id="thumbnail" type="checkbox"> Embed thumbnail</label><label><input id="subtitles" type="checkbox"> Save English subtitles</label></div>
+  <label class="media-checkbox"><input type="checkbox" id="skipDuplicates" checked> Skip previously queued or completed URLs in the same format</label><details id="advanced"><summary>Login cookies & advanced options</summary><div class="grid2"><div><label for="cookieMode">Cookie source</label><select id="cookieMode"><option value="none">None</option><option value="browser">Browser cookies</option><option value="file">cookies.txt file</option></select></div><div id="browserGroup" class="hidden"><label for="cookieBrowser">Browser</label><select id="cookieBrowser"><option value="firefox">Firefox</option><option value="chrome">Chrome</option><option value="edge">Edge</option><option value="brave">Brave</option><option value="chromium">Chromium</option><option value="opera">Opera</option><option value="vivaldi">Vivaldi</option><option value="safari">Safari</option></select></div></div><div id="fileGroup" class="hidden"><label for="cookieFile">Absolute cookies.txt path</label><input id="cookieFile" placeholder="/path/to/cookies.txt"></div><label for="extra">Extra options</label><input id="extra" placeholder="--limit-rate 5M --write-info-json"><p class="hint">Only supported safe options are accepted; see README. Cookies are read locally. Do not share logs containing private URLs.</p></details>
+  <div id="networkNotice" class="notice hidden">Authenticated network mode · YouTube video and playlist links only. The server stores completed files until the operator removes them. Download only media you have permission to save.</div><div id="settingWarning" class="hint"></div>
+  <div class="submit-row"><button id="start" class="btn primary large">Start queue</button><button id="single" class="btn large">Download URL now</button><button id="open" class="btn">Open folder</button></div>
+  <p class="hint">Download only media you own or have permission to save. DRM protection is not bypassed.</p>
+ </section>
+ <section class="panel activity">
+  <div class="section-head"><h1>Activity</h1><span id="queueState" class="tag">Paused</span></div>
+  <div class="stats"><div><strong id="activeCount">0</strong><span>Active</span></div><div><strong id="pendingCount">0</strong><span>Waiting</span></div><div><strong id="doneCount">0</strong><span>Completed</span></div><div><strong id="failedCount">0</strong><span>Unsuccessful</span></div></div>
+  <div class="row wrap controls"><button id="pause" class="btn">Pause queue</button><button id="resume" class="btn primary">Resume</button><button id="stop" class="btn danger">Stop active</button><button id="cancelQueued" class="btn">Cancel waiting</button></div>
+  <p class="hint">Pause holds waiting jobs; Stop also cancels active downloads.</p>
+  <div class="row filters"><label for="filter">Show</label><select id="filter"><option value="all">All activity</option><option value="active">Active & waiting</option><option value="completed">Completed</option><option value="failed">Unsuccessful</option><option value="history">Cleared history</option></select><input id="search" placeholder="Filter by title or URL" aria-label="Filter activity"><button id="clearActivity" class="btn primary" title="Hide finished downloads; restore them from Cleared history. Files and logs are kept." disabled>Clear finished</button></div>
+  <div id="jobs" class="jobs"><div class="empty">Downloads will appear here.</div></div>
+  <div class="row wrap"><button id="mergeFiles" class="btn primary" disabled>Merge download folder…</button><span class="hint">Join completed downloads in submission order.</span></div>
+  <div id="deliveryBox" class="block hidden"><div class="section-head"><h2>Completed files</h2><span id="deliveryStatus" class="muted"></span></div><div id="deliveryFiles" class="draft-list"></div></div><div class="section-head log-head"><h2>Job log</h2><div class="row"><button id="saveLog" class="btn small quiet" disabled>Save full log</button><button id="showFolder" class="btn small quiet" disabled>Folder</button></div></div>
+  <div id="selectedTitle" class="muted selected-title">Select an activity item to see its complete output.</div>
+  <pre id="log" tabindex="0">No job selected.</pre>
+ </section>
+</main>
+<footer><span id="footerVersion">YTDForge 1.1.0 Desktop · ForgeAF</span><span>Build because we love it. Share because it's useful.</span></footer>
+<div id="toast" role="status" aria-live="polite" class="toast hidden"></div>
+<dialog id="diag"><div class="section-head"><h1>Diagnostics & tools</h1><button id="closeDiag" class="btn quiet">Close</button></div><div id="diagContent"></div><div class="row wrap"><button id="refreshTools" class="btn">Refresh checks</button><button id="repairTools" class="btn">Repair dependencies</button><button id="updateTools" class="btn primary">Update managed tools</button><button id="saveDiag" class="btn">Save diagnostic report</button></div><h2>Tool output</h2><pre id="toolLog"></pre><h2>Application log</h2><pre id="appLog"></pre></dialog>
+<dialog id="mediaDialog" class="media-dialog">
+  <div class="section-head media-title"><div><h1>FFmpeg Media Tools</h1><p class="hint" id="mediaHealth">Checking FFmpeg and FFprobe…</p></div><button id="mediaClose" class="btn quiet">Close</button></div>
+  <div id="mediaMessage" class="notice hidden" role="status" aria-live="polite"></div>
+  <div class="media-layout">
+    <section class="media-section media-source">
+      <div class="section-head"><h2>Source files</h2><button id="mediaRefresh" class="btn small quiet">Refresh files</button></div>
+      <div id="mediaLocalBrowse">
+        <label for="mediaDir">Browse a folder</label><div class="row media-input-row"><input id="mediaDir" placeholder="downloads or absolute folder"><button id="mediaGo" class="btn small">Go</button><button id="mediaUp" class="btn small">Up</button><button id="mediaNative" class="btn small hidden">Choose files…</button></div>
+        <label class="media-checkbox"><input type="checkbox" id="mediaRecursive"> Include files in subfolders</label>
+        <label for="mediaDirect">Or enter a media file path</label><div class="row media-input-row"><input id="mediaDirect" placeholder="/path/to/video.mp4"><button id="mediaAddPath" class="btn small">Add</button></div>
+      </div>
+      <p id="mediaRemoteHint" class="hint hidden">Select completed downloads or previous Media Tools outputs from this server.</p>
+      <div id="mediaFiles" class="media-list"><div class="empty">Loading files…</div></div>
+      <div class="section-head media-subhead"><h2>Selected inputs</h2><div class="row"><button id="mediaLoadOrder" class="btn small">Load download order</button><button id="mediaClear" class="btn small quiet">Clear</button></div></div>
+      <div id="mediaSelected" class="media-list selected-inputs"><div class="empty">Add media files above.</div></div>
+      <p class="hint">Merge order: top to bottom. For track combining: video first, audio second.</p>
+      <div class="row wrap"><button id="mediaInspect" class="btn">Inspect selected file</button><button id="mediaPreview" class="btn">Preview / trim</button></div>
+      <pre id="mediaInfo" class="media-info hidden"></pre>
+    </section>
+    <section class="media-section media-processing">
+      <div class="section-head"><h2>Processing options</h2><button id="processingProfiles" class="btn small">Presets</button></div>
+      <label for="mediaOperation">Operation</label><select id="mediaOperation">
+        <option value="">Choose an operation…</option>
+        <optgroup label="Combine"><option value="join">Merge video files (sequential clips)</option><option value="merge">Combine video + audio tracks</option></optgroup>
+        <optgroup label="Convert"><option value="video">Convert / compress video</option><option value="audio">Convert / extract audio</option><option value="remux">Remux container (lossless)</option><option value="track">Extract original audio track</option></optgroup>
+        <optgroup label="Edit"><option value="trim">Trim video</option><option value="mute">Remove audio</option><option value="frame">Extract still frame</option><option value="normalize">Normalize audio volume</option></optgroup>
+      </select>
+      <p id="mediaOperationHint" class="hint">Choose a specific operation. No files are processed automatically.</p>
+      <div class="media-choices"><div><label for="mediaFormat">Output format</label><select id="mediaFormat" disabled></select></div><div id="mediaQualityGroup"><label for="mediaQuality">Quality</label><select id="mediaQuality"><option value="high">High</option><option value="balanced" selected>Balanced</option><option value="small">Smaller file</option></select></div></div>
+      <div class="media-choices"><div id="mediaResolutionGroup"><label for="mediaResolution">Resolution</label><select id="mediaResolution"><option value="0">Keep original</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option></select></div>
+      <div id="mediaJoinModeGroup" class="hidden"><label for="mediaJoinMode">Merge method</label><select id="mediaJoinMode"><option value="auto" selected>Automatic · fast when compatible</option><option value="copy">Fast · lossless stream copy</option><option value="encode">Compatibility · re-encode</option></select></div></div>
+      <div id="mediaEncodeGroup" class="hidden"><label class="media-checkbox"><input type="checkbox" id="mediaEncode"> <span id="mediaEncodeLabel">Normalize / re-encode</span></label></div>
+      <div id="mediaShortestGroup" class="hidden"><label class="media-checkbox"><input type="checkbox" id="mediaShortest"> Stop at shorter track</label></div>
+      <div id="mediaTimeGroup" class="grid2 hidden"><div><label for="mediaStart">Start / frame time</label><input id="mediaStart" value="0" placeholder="00:00:00"></div><div id="mediaEndGroup"><label for="mediaEnd">Trim end</label><input id="mediaEnd" placeholder="00:00:30"></div></div>
+      <div class="media-output-controls">
+      <div class="media-output-grid">
+        <div><label for="mediaName" title="Enter a name without the file extension">Output filename (no extension)</label><input id="mediaName" placeholder="Automatic unique name"></div>
+        <div id="mediaOutputGroup"><label for="mediaOutput">Output folder</label><div class="row media-input-row"><input id="mediaOutput" value="media-output"><button id="mediaPickOutput" class="btn small hidden">Browse…</button></div></div>
+      </div>
+      <p id="mediaOutputHint" class="hint">A new file is created; original media is never overwritten.</p>
+      <div class="row wrap"><button id="mediaRun" class="btn primary large" disabled>Run FFmpeg</button><button id="mediaBatch" class="btn" disabled>Process separately</button><button id="mediaStop" class="btn danger" disabled>Stop processing</button></div>
+      </div>
+      <div class="media-activity">
+      <div class="section-head media-subhead"><h2>Media Tools activity</h2><span id="mediaJobState" class="muted">Idle</span></div>
+      <div id="mediaJobs" class="media-list media-job-list"><div class="empty">No processing jobs yet.</div></div>
+      <div class="row wrap" id="mediaResultActions"></div><p id="mediaResultPath" class="hint result-path" aria-live="polite"></p>
+      <h2>Processing log</h2><pre id="mediaLog" class="media-log" tabindex="0" aria-label="FFmpeg processing log">Select a processing job.</pre>
+      </div>
+    </section>
+  </div>
+</dialog>
+<dialog id="sitesDialog" class="studio-dialog">
+ <div class="section-head"><h1>Supported sites</h1><button id="sitesClose" class="btn">Close</button></div>
+ <p id="sitesStatus" class="hint">Reading installed yt-dlp extractors…</p>
+ <div class="row"><input id="sitesSearch" placeholder="Search site or extractor" aria-label="Search supported sites"><button id="sitesRefresh" class="btn">Refresh list</button></div>
+ <div id="sitesList" class="studio-list"></div>
+ <label for="sitesURL">Check a media URL (metadata only)</label><div class="row"><input id="sitesURL" placeholder="https://…"><button id="sitesCheck" class="btn primary">Check URL</button></div>
+ <div id="sitesCheckResult" class="studio-list compact"></div>
+ <p class="hint">Extractor entries are not unique websites. Availability varies by URL, login, region and upstream changes. DRM is not bypassed.</p>
+ </dialog>
+ <dialog id="profilesDialog" class="studio-dialog profile-dialog">
+ <div class="section-head"><h1 id="profilesTitle">Profiles</h1><button id="profilesClose" class="btn">Close</button></div>
+ <label for="profilesSelect">Saved profile</label><select id="profilesSelect"></select>
+ <div class="row"><button id="profilesApply" class="btn primary">Apply selected</button><button id="profilesDelete" class="btn danger">Delete custom</button></div>
+ <label for="profilesName">Save current settings as</label><div class="row"><input id="profilesName" maxlength="60" placeholder="Name your profile"><button id="profilesSave" class="btn">Save profile</button></div>
+ <p id="profilesHint" class="hint"></p>
+ </dialog>
+ <dialog id="playerDialog" class="studio-dialog player-dialog">
+ <div class="section-head"><h1>Media preview</h1><button id="playerClose" class="btn">Close</button></div>
+ <p id="playerName" class="hint"></p><div id="playerHost"></div><p id="playerStatus" class="hint"></p>
+ <div id="playerTrim" class="row wrap"><button id="playerStart" class="btn">Mark start</button><button id="playerEnd" class="btn">Mark end</button><button id="playerApply" class="btn primary">Use trim range</button></div>
+ <p id="playerRange" class="hint"></p>
+ </dialog>
+ <dialog id="formatsDialog" class="studio-dialog"><div class="section-head"><h1>Media format inspector</h1><button id="formatsClose" class="btn">Close</button></div><div id="formatsContent" class="studio-list formats-list"></div></dialog>
+<dialog id="manualDialog" class="manual-dialog" aria-labelledby="manualTitle">
+ <div class="manual-header">
+  <div><h1 id="manualTitle">YTDForge · User manual</h1><p class="hint">ForgeAF · Desktop 1.1.0 / Web 1.0.14</p></div>
+  <div class="manual-actions"><a class="btn primary" id="manualDownload" href="/manual/YTDForge-User-Manual.pdf" download="YTDForge-1.1.0-User-Manual.pdf">Download PDF</a><button id="manualClose" class="btn">Close</button></div>
+ </div>
+ <div class="manual-grid">
+  <aside class="manual-sidebar">
+   <h2>Contents</h2><input id="manualSearch" type="search" placeholder="Search manual…" aria-label="Search manual">
+   <p id="manualSearchStatus" class="hint" aria-live="polite"></p><nav id="manualContents" aria-label="Manual sections"></nav>
+  </aside>
+  <section class="manual-main" aria-label="Manual viewer">
+   <div class="manual-toolbar">
+    <button id="manualPrev" class="btn" disabled>← Previous</button><span id="manualPage" aria-live="polite">Loading…</span><button id="manualNext" class="btn" disabled>Next →</button>
+    <div class="manual-view-controls"><button id="manualTextToggle" class="btn" disabled>Text view</button><button id="manualMinus" class="btn" aria-label="Zoom out" disabled>−</button><button id="manualFit" class="btn" disabled>Fit width</button><button id="manualFitPage" class="btn" disabled>Fit page</button><button id="manualPlus" class="btn" aria-label="Zoom in" disabled>+</button></div>
+   </div>
+   <div id="manualReader" class="manual-reader" tabindex="0" aria-label="Manual page">
+    <p id="manualError" class="hint" role="status">Loading offline manual…</p>
+    <div id="manualPaper" class="manual-paper" hidden><img id="manualImage" alt=""><div id="manualLinks"></div></div>
+    <pre id="manualText" class="manual-text" hidden></pre>
+   </div>
+  </section>
+ </div>
+</dialog>
+ <script src="/app.js"></script>
+<script src="/media.js"></script>
+<script src="/manual.js"></script>
+</body></html>

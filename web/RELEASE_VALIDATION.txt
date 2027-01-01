@@ -1,0 +1,23 @@
+ForgeAF | YTDForge source release validation
+===========================================
+Desktop 1.1.0 / Web 1.0.14
+
+Automated Linux checks:
+  Web: 25 passed, zero failed.
+  Desktop: 31 passed, zero failed.
+  Coverage includes offline tool verification, queue behavior, FFmpeg
+  processing of synthetic fixtures, native edit-menu logic (Desktop),
+  network restrictions and documentation routes/renderer.
+  Linux Web start.sh smoke test passed using a mock downloader and real
+  installed FFmpeg; the downloaded PDF matched the packaged PDF exactly.
+  Manual contains 27 pages, 27 PDF bookmarks and 82 internal page links.
+
+Release qualification:
+  Windows Desktop Preview 14 passed the user's diagnostics.
+  These ZIPs are source launch packages, not signed native installers.
+  The Desktop Electron dependency tree could not be resolved in the
+  restricted build environment; the npm cache does not contain Electron.
+  Native Electron rendering, fresh live first-run provisioning, a
+  connected npm audit and Windows/Linux target qualification remain
+  necessary before advertising this as a fully verified public release.
+  No security warnings were suppressed and no new npm dependency was added.
